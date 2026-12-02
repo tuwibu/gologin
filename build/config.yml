@@ -1,0 +1,42 @@
+version: '3'
+
+# Used to generate the exe version resource and manifest.
+# The runtime version shown in the app comes from main.Version, stamped by the release build.
+info:
+  companyName: "GoLogin"
+  productName: "GoLogin"
+  productIdentifier: "app.gologin.standalone"
+  description: "GoLogin standalone profile manager"
+  copyright: "(c) 2026 GoLogin"
+  comments: "GoLogin"
+  version: "0.1.0"
+
+# Dev mode configuration
+dev_mode:
+  root_path: .
+  log_level: warn
+  debounce: 1000
+  ignore:
+    dir:
+      - .git
+      - node_modules
+      - frontend
+      - bin
+      - plans
+      - docs
+    file:
+      - .DS_Store
+      - .gitignore
+      - .gitkeep
+      - "*_test.go"
+    watched_extension:
+      - "*.go"
+    git_ignore: true
+  executes:
+    - cmd: wails3 build DEV=true
+      type: blocking
+    - cmd: wails3 task common:dev:frontend
+      type: background
+    - cmd: wails3 task run
+      type: primary
+      exit_policy: shutdown

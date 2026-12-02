@@ -1,0 +1,428 @@
+{
+  "brand": "GoLogin",
+  "nav": {
+    "profiles": "Hồ sơ",
+    "trash": "Thùng rác",
+    "proxies": "Proxy",
+    "groups": "Nhóm",
+    "browsers": "Trình duyệt",
+    "settings": "Cài đặt",
+    "openNavigation": "Mở điều hướng",
+    "collapseNav": "Thu gọn menu",
+    "expandNav": "Mở rộng menu"
+  },
+  "common": {
+    "back": "Quay lại",
+    "breadcrumb": "Đường dẫn",
+    "preferences": "Tùy chọn",
+    "theme": "Giao diện",
+    "language": "Ngôn ngữ",
+    "darkMode": "Chế độ tối",
+    "lightMode": "Chế độ sáng",
+    "toggleTheme": "Đổi giao diện",
+    "comingSoon": "Sắp có",
+    "apply": "Áp dụng",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "edit": "Sửa",
+    "error": "Đã xảy ra lỗi",
+    "save": "Lưu"
+  },
+  "status": {
+    "running": "Đang chạy: {{count}}",
+    "downloading": "Đang tải {{title}} {{percent}}%",
+    "downloadFailed": "Tải {{title}} thất bại: {{message}}"
+  },
+  "table": {
+    "bulkActions": "Thao tác hàng loạt",
+    "clearSelection": "Bỏ chọn",
+    "emptyHint": "Chưa có dữ liệu để hiển thị.",
+    "emptyTitle": "Không có dữ liệu",
+    "loadFailed": "Không tải được dữ liệu.",
+    "refresh": "Làm mới",
+    "resetColumns": "Đặt lại độ rộng cột",
+    "search": "Tìm kiếm...",
+    "selected": "Đã chọn {{count}}"
+  },
+  "profiles": {
+    "summary": "Tổng cộng {{count}} profile",
+    "searchPlaceholder": "Tìm theo tên profile...",
+    "create": "Tạo",
+    "creating": "Đang tạo...",
+    "importing": "Đang nhập...",
+    "col": {
+      "name": "Tên",
+      "group": "Nhóm",
+      "tags": "Tag",
+      "proxy": "Proxy",
+      "version": "Phiên bản",
+      "status": "Trạng thái",
+      "lastOpened": "Mở lần cuối",
+      "actions": "Thao tác",
+      "deletedAt": "Xóa lúc"
+    },
+    "status": {
+      "idle": "Đã dừng",
+      "loading": "Đang khởi động",
+      "downloading": "Đang tải trình duyệt",
+      "running": "Đang chạy",
+      "closing": "Đang đóng",
+      "error": "Lỗi"
+    },
+    "actions": {
+      "open": "Mở",
+      "openAria": "Mở profile",
+      "close": "Đóng",
+      "closeAria": "Đóng profile",
+      "starting": "Đang mở",
+      "cancel": "Hủy khởi động",
+      "focus": "Đưa cửa sổ lên trước",
+      "regenerate": "Tạo lại fingerprint",
+      "trash": "Chuyển vào thùng rác"
+    },
+    "filter": {
+      "group": "Lọc theo nhóm",
+      "tag": "Lọc theo tag"
+    },
+    "version": {
+      "latest": "Mới nhất",
+      "installed": "Đã cài"
+    },
+    "proxy": {
+      "direct": "Kết nối trực tiếp",
+      "saved": "Proxy đã lưu",
+      "savedPlaceholder": "Chọn proxy đã lưu (tùy chọn)",
+      "string": "Chuỗi proxy",
+      "stringPlaceholder": "host:port, host:port:user:pass hoặc user:pass@host:port",
+      "check": "Kiểm tra",
+      "checkFailed": "Không kiểm tra được proxy.",
+      "alive": "Proxy hoạt động. IP {{ip}} ({{country}}), {{ms}} ms.",
+      "dead": "Proxy không hoạt động: {{error}}"
+    },
+    "field": {
+      "name": "Tên profile",
+      "namePlaceholder": "Ví dụ: Shop 01",
+      "group": "Nhóm",
+      "noGroup": "Không có nhóm",
+      "tags": "Tag",
+      "tagsPlaceholder": "Nhập tag rồi nhấn Enter",
+      "note": "Ghi chú",
+      "proxy": "Proxy",
+      "version": "Phiên bản trình duyệt",
+      "webrtc": "Bật WebRTC",
+      "webrtcHint": "Tắt nếu muốn chặn WebRTC lộ IP thật."
+    },
+    "new": {
+      "button": "Tạo profile",
+      "title": "Tạo profile",
+      "tabSingle": "Một profile",
+      "tabBulk": "Hàng loạt",
+      "tabImport": "Nhập danh sách"
+    },
+    "edit": {
+      "title": "Sửa profile"
+    },
+    "bulk": {
+      "count": "Số lượng",
+      "startIndex": "Số bắt đầu",
+      "prefix": "Tiền tố tên",
+      "prefixHint": "Tên = tiền tố + số thứ tự, ví dụ \"Profile 1\".",
+      "proxies": "Danh sách proxy",
+      "proxiesHint": "Mỗi dòng một proxy, gán xoay vòng cho các profile. Để trống nếu không dùng proxy.",
+      "progress": "Đã tạo {{done}}/{{total}}",
+      "result": "Đã tạo {{created}} profile, {{failed}} lỗi.",
+      "failedItem": "Mục",
+      "failedReason": "Lý do",
+      "again": "Tạo tiếp",
+      "open": "Mở",
+      "close": "Đóng",
+      "group": "Đổi nhóm",
+      "tags": "Gán tag",
+      "proxy": "Gán proxy",
+      "trash": "Thùng rác"
+    },
+    "running": {
+      "count": "{{count}} đang chạy",
+      "closeAll": "Đóng tất cả",
+      "closeAllTitle": "Đóng tất cả profile?",
+      "closeAllBody": "{{count}} profile đang chạy sẽ bị đóng.",
+      "arrange": {
+        "button": "Sắp xếp",
+        "gridLabel": "Lưới",
+        "gridDescription": "Xếp đều các cửa sổ trên màn hình.",
+        "gridGapLabel": "Lưới có khoảng cách",
+        "gridGapDescription": "Lưới như trên, cách nhau 8 px.",
+        "rowLabel": "Cạnh nhau",
+        "rowDescription": "Tất cả cửa sổ trên một hàng.",
+        "columnLabel": "Chồng dọc",
+        "columnDescription": "Tất cả cửa sổ trên một cột."
+      },
+      "toast": {
+        "allClosed": "Đã đóng tất cả profile",
+        "closeFailed": "Không đóng được tất cả profile",
+        "arranged": "Đã sắp xếp cửa sổ",
+        "arrangeFailed": "Không sắp xếp được cửa sổ"
+      }
+    },
+    "bulkOpen": {
+      "action": "Mở với tùy chọn...",
+      "title": "Mở profile",
+      "desc": "Sẽ mở {{count}} profile. Profile đang chạy được bỏ qua.",
+      "start": "Mở {{count}} profile",
+      "concurrency": "Số profile mở đồng thời",
+      "concurrencyHint": "Số profile khởi động cùng lúc ({{min}}-{{max}}).",
+      "concurrencyInvalid": "Nhập số nguyên từ {{min}} đến {{max}}",
+      "delay": "Độ trễ (ms)",
+      "delayHint": "Nghỉ giữa hai lần mở.",
+      "delayInvalid": "Nhập số nguyên từ 0 đến {{max}}",
+      "proxies": "Danh sách proxy tạm thời (không bắt buộc)",
+      "proxiesHint": "Mỗi dòng một proxy, gán xoay vòng cho các profile chỉ trong lần mở này. Không được lưu.",
+      "proxiesInvalid": "{{count}} dòng không hợp lệ (dòng {{lines}})",
+      "proxiesCount": "{{count}} proxy hợp lệ",
+      "progress": "Xong {{done}}/{{total}}, lỗi {{failed}}",
+      "result": "Đã mở {{ok}} profile, lỗi {{failed}}.",
+      "cancelRun": "Dừng mở",
+      "cancelled": "Đã dừng. Các profile đang khởi động vẫn tiếp tục.",
+      "startFailed": "Không bắt đầu mở được các profile",
+      "cancelFailed": "Không dừng được việc mở"
+    },
+    "bulkEdit": {
+      "group": "Đổi nhóm cho {{count}} profile",
+      "tags": "Gán tag cho {{count}} profile (thay thế tag hiện có)",
+      "proxy": "Gán proxy cho {{count}} profile"
+    },
+    "import": {
+      "label": "Danh sách profile",
+      "hint": "Mỗi dòng: tên|proxy (proxy có thể bỏ trống).",
+      "loadFile": "Chọn tệp .txt/.csv",
+      "check": "Kiểm tra",
+      "ok": "Hợp lệ",
+      "problemName": "Tên không hợp lệ",
+      "problemProxy": "Proxy không hợp lệ",
+      "validCount": "{{count}} dòng hợp lệ",
+      "invalidCount": "{{count}} dòng lỗi (sẽ bị bỏ qua)",
+      "previewTruncated": "Hiển thị {{shown}}/{{total}} dòng đầu.",
+      "readFailed": "Không đọc được tệp.",
+      "submit": "Nhập {{count}} profile"
+    },
+    "trash": {
+      "confirmTitle": "Chuyển vào thùng rác?",
+      "confirmBodyOne": "Profile \"{{name}}\" sẽ được chuyển vào thùng rác. Bạn có thể khôi phục sau.",
+      "confirmBodyMany": "{{count}} profile sẽ được chuyển vào thùng rác. Bạn có thể khôi phục sau.",
+      "confirm": "Chuyển vào thùng rác",
+      "summary": "Có {{count}} profile trong thùng rác",
+      "back": "Về danh sách profile"
+    },
+    "restore": {
+      "action": "Khôi phục",
+      "confirmTitle": "Khôi phục profile?",
+      "confirmBody": "Khôi phục {{count}} profile.",
+      "confirm": "Khôi phục"
+    },
+    "hardDelete": {
+      "action": "Xóa vĩnh viễn",
+      "confirmTitle": "Xóa vĩnh viễn?",
+      "confirmBody": "Xóa vĩnh viễn {{count}} profile cùng toàn bộ dữ liệu trình duyệt. Không thể hoàn tác.",
+      "confirm": "Xóa vĩnh viễn"
+    },
+    "regenerate": {
+      "confirmTitle": "Tạo lại fingerprint?",
+      "confirmBody": "Profile \"{{name}}\" sẽ nhận một fingerprint hoàn toàn mới. Dữ liệu duyệt web được giữ nguyên.",
+      "confirm": "Tạo lại"
+    },
+    "toast": {
+      "created": "Đã tạo profile",
+      "createFailed": "Không tạo được profile",
+      "importFailed": "Nhập danh sách thất bại",
+      "updated": "Đã cập nhật profile",
+      "updatedMany": "Đã cập nhật {{count}} profile",
+      "trashed": "Đã chuyển {{count}} profile vào thùng rác",
+      "restored": "Đã khôi phục {{count}} profile",
+      "deleted": "Đã xóa vĩnh viễn {{count}} profile",
+      "fingerprintRegenerated": "Đã tạo lại fingerprint",
+      "someFailed": "{{count}} profile thất bại"
+    },
+    "validation": {
+      "nameRequired": "Nhập tên profile",
+      "nameTooLong": "Tối đa {{max}} ký tự",
+      "noteTooLong": "Ghi chú tối đa {{max}} ký tự",
+      "proxyInvalid": "Proxy không hợp lệ. Dùng host:port, host:port:user:pass hoặc user:pass@host:port.",
+      "proxyListInvalid": "Có dòng proxy không hợp lệ.",
+      "tagTooLong": "Mỗi tag tối đa {{max}} ký tự",
+      "tooManyTags": "Tối đa {{max}} tag",
+      "countRange": "Số lượng từ 1 đến {{max}}",
+      "prefixRequired": "Nhập tiền tố tên",
+      "startIndex": "Số bắt đầu phải từ 0 trở lên"
+    }
+  },
+  "proxies": {
+    "summary": "Tổng cộng {{count}} proxy",
+    "searchPlaceholder": "Tìm theo địa chỉ, tên, IP, quốc gia...",
+    "col": {
+      "scheme": "Loại",
+      "address": "Địa chỉ",
+      "username": "Tài khoản",
+      "status": "Trạng thái",
+      "country": "Quốc gia",
+      "publicIp": "IP công khai",
+      "lastChecked": "Kiểm tra lần cuối",
+      "actions": "Thao tác"
+    },
+    "status": {
+      "live": "Hoạt động",
+      "die": "Chết",
+      "pending": "Chưa kiểm tra"
+    },
+    "field": {
+      "scheme": "Loại",
+      "address": "Địa chỉ (host:port)",
+      "username": "Tài khoản",
+      "password": "Mật khẩu",
+      "name": "Tên",
+      "nameHint": "Nhãn tùy chọn. Mặc định là địa chỉ.",
+      "format": "Định dạng mỗi dòng"
+    },
+    "new": {
+      "button": "Thêm proxy",
+      "title": "Thêm proxy",
+      "tabSingle": "Một proxy",
+      "tabBulk": "Nhập hàng loạt",
+      "create": "Thêm proxy"
+    },
+    "edit": {
+      "title": "Sửa proxy"
+    },
+    "import": {
+      "label": "Danh sách proxy",
+      "hint": "Mỗi dòng một proxy, tối đa {{max}} dòng.",
+      "autoDetect": "Tự nhận dạng",
+      "submit": "Nhập {{count}} proxy",
+      "importing": "Đang nhập...",
+      "failed": "Nhập proxy thất bại",
+      "inserted": "Đã thêm {{count}} proxy mới",
+      "dup": "Bỏ qua trùng lặp: {{count}}",
+      "invalid": "Bỏ qua dòng sai định dạng: {{count}}",
+      "again": "Nhập tiếp"
+    },
+    "verify": {
+      "valid": "hợp lệ trên {{total}} dòng",
+      "malformed": "{{count}} dòng sai định dạng",
+      "duplicates": "{{count}} dòng trùng",
+      "tooMany": "quá nhiều dòng (tối đa {{max}})"
+    },
+    "check": {
+      "one": "Kiểm tra proxy",
+      "many": "Kiểm tra đã chọn",
+      "progress": "Đã kiểm tra {{done}}/{{total}}",
+      "alive": "Proxy hoạt động. IP {{ip}} ({{country}}).",
+      "dead": "Proxy không hoạt động.",
+      "batchDone": "{{alive}}/{{total}} proxy hoạt động",
+      "failed": "Không kiểm tra được proxy."
+    },
+    "delete": {
+      "action": "Xóa",
+      "title": "Xóa proxy?",
+      "bodyOne": "Proxy {{address}} sẽ bị xóa. Các hồ sơ đang dùng nó vẫn được giữ và chuyển sang kết nối trực tiếp.",
+      "bodyMany": "{{count}} proxy sẽ bị xóa. Các hồ sơ đang dùng chúng vẫn được giữ và chuyển sang kết nối trực tiếp.",
+      "confirm": "Xóa"
+    },
+    "toast": {
+      "created": "Đã thêm proxy",
+      "updated": "Đã cập nhật proxy",
+      "deleted": "Đã xóa {{count}} proxy"
+    },
+    "validation": {
+      "addressInvalid": "Nhập đúng host:port (cổng 1-65535).",
+      "nameTooLong": "Tối đa {{max}} ký tự"
+    }
+  },
+  "groups": {
+    "summary": "Tổng cộng {{count}} nhóm",
+    "searchPlaceholder": "Tìm theo tên hoặc ghi chú...",
+    "col": {
+      "name": "Tên",
+      "note": "Ghi chú",
+      "profiles": "Số hồ sơ",
+      "actions": "Thao tác"
+    },
+    "field": {
+      "name": "Tên nhóm",
+      "color": "Màu",
+      "note": "Ghi chú"
+    },
+    "new": {
+      "button": "Thêm nhóm",
+      "title": "Thêm nhóm",
+      "create": "Tạo"
+    },
+    "edit": {
+      "title": "Sửa nhóm"
+    },
+    "delete": {
+      "action": "Xóa nhóm",
+      "title": "Xóa nhóm?",
+      "body": "Nhóm \"{{name}}\" sẽ bị xóa. {{count}} hồ sơ trong nhóm KHÔNG bị xóa, chỉ không còn thuộc nhóm nào.",
+      "confirm": "Xóa nhóm"
+    },
+    "toast": {
+      "created": "Đã tạo nhóm",
+      "updated": "Đã cập nhật nhóm",
+      "deleted": "Đã xóa nhóm"
+    },
+    "validation": {
+      "nameRequired": "Nhập tên nhóm",
+      "nameTooLong": "Tối đa {{max}} ký tự",
+      "noteTooLong": "Ghi chú tối đa {{max}} ký tự"
+    }
+  },
+  "browsers": {
+    "summary": "{{count}} phiên bản trình duyệt",
+    "searchPlaceholder": "Tìm phiên bản...",
+    "col": {
+      "version": "Phiên bản",
+      "status": "Trạng thái",
+      "actions": "Thao tác"
+    },
+    "installed": "Đã cài",
+    "notInstalled": "Chưa cài",
+    "download": "Tải về",
+    "openFolder": "Mở thư mục dữ liệu",
+    "folder": "Thư mục dữ liệu: {{path}}",
+    "offline": "Không kết nối được máy chủ tải về. Chỉ hiển thị các phiên bản đã cài.",
+    "delete": {
+      "action": "Xóa",
+      "title": "Xóa trình duyệt?",
+      "body": "Phiên bản {{version}} sẽ bị xóa khỏi ổ đĩa. Bạn có thể tải lại sau.",
+      "confirm": "Xóa"
+    },
+    "toast": {
+      "downloaded": "Đã tải xong trình duyệt {{version}}",
+      "deleted": "Đã xóa trình duyệt {{version}}"
+    }
+  },
+  "settings": {
+    "language": "Ngôn ngữ",
+    "themeLabel": "Giao diện",
+    "theme": {
+      "dark": "Tối",
+      "light": "Sáng",
+      "system": "Theo hệ thống"
+    },
+    "ramGate": "Giới hạn RAM (%)",
+    "ramGateHint": "Không mở thêm hồ sơ khi RAM vượt mức này ({{min}}-{{max}}). Áp dụng sau khi khởi động lại.",
+    "maxBulk": "Số hồ sơ mở đồng thời",
+    "maxBulkHint": "Số hồ sơ được mở cùng lúc khi thao tác hàng loạt ({{min}}-{{max}}).",
+    "saved": "Đã lưu cài đặt",
+    "saveFailed": "Không lưu được cài đặt",
+    "loadFailed": "Không tải được cài đặt.",
+    "data": {
+      "title": "Dữ liệu",
+      "open": "Mở thư mục dữ liệu"
+    },
+    "version": "Phiên bản {{version}}",
+    "validation": {
+      "ramRange": "Nhập số nguyên từ {{min}} đến {{max}}",
+      "bulkRange": "Nhập số nguyên từ {{min}} đến {{max}}"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    /* Emit must not land next to vite.config.ts: Vite resolves vite.config.js BEFORE
+     * vite.config.ts, so a compiled sibling silently shadows the source and every later edit
+     * to the .ts is ignored. Composite projects must emit, so redirect it out of the way. */
+    "outDir": "./node_modules/.tmp/tsconfig-node-out"
+  },
+  "include": [
+    "vite.config.ts"
+  ]
+}

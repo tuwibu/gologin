@@ -1,0 +1,296 @@
+/* Fonts come from fk (@tuwibu/fluentkit-react/fonts.css, loaded in main.tsx):
+   Geist (sans) + Geist Mono. */
+@import 'tailwindcss';
+
+/* App tokens aliased to fk (@tuwibu/fluentkit-react). fk owns the palette and
+   flips light/dark via [data-theme] on <html>
+   (PersistedConfigProvider in providers/theme.tsx) — so a single :root suffices; no
+   .dark override block. Legacy names (--foreground, shadcn tokens)
+   are kept as thin aliases so files not yet renamed resolve to fk values. */
+:root {
+  --background: var(--fk-bg);
+  --background-solid: var(--fk-card-solid);
+  --foreground: var(--fk-fg);
+  --card: var(--fk-card);
+  --card-foreground: var(--fk-fg);
+  --popover: var(--fk-popover);
+  --popover-foreground: var(--fk-fg);
+  --primary: var(--fk-primary);
+  --primary-foreground: var(--fk-primary-fg);
+  --secondary: var(--fk-card);
+  --secondary-foreground: var(--fk-fg);
+  --muted: var(--fk-row-hover);
+  --muted-foreground: var(--fk-muted);
+  --accent: var(--fk-primary);
+  --accent-foreground: var(--fk-primary-fg);
+  --destructive: var(--fk-destr);
+  --destructive-foreground: var(--fk-destr-fg);
+  --border: var(--fk-card-border);
+  --input: var(--fk-control);
+  --ring: var(--fk-primary);
+  --chart-1: var(--fk-c1);
+  --chart-2: var(--fk-c2);
+  --chart-3: var(--fk-c3);
+  --chart-4: var(--fk-c4);
+  --chart-5: var(--fk-c5);
+  --radius: var(--fk-radius-base);
+  --sidebar: transparent;
+  --sidebar-foreground: var(--fk-fg);
+  --sidebar-primary: var(--fk-primary);
+  --sidebar-primary-foreground: var(--fk-primary-fg);
+  --sidebar-accent: var(--fk-nav-active);
+  --sidebar-accent-foreground: var(--fk-fg);
+  --sidebar-border: var(--fk-card-border);
+  --sidebar-ring: var(--fk-primary);
+}
+
+@theme inline {
+  --font-sans: var(--fk-font-sans);
+  --font-mono: var(--fk-font-mono);
+
+  /* Typography scale — single source of truth. Default body 12px.
+     Use these tokens (text-micro/caption/body/title/heading/display); avoid
+     arbitrary text-[Npx] for any text ≤16px. Display numerics (KPI/hero ≥18px)
+     keep their literal sizes by design. Rescale the whole app here — cascades. */
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-body: 0.8125rem;
+  --text-body--line-height: 1.125rem;
+  --text-title: 0.875rem;
+  --text-title--line-height: 1.25rem;
+  --text-heading: 1rem;
+  --text-heading--line-height: 1.5rem;
+  --text-display: 1.25rem;
+  --text-display--line-height: 1.75rem;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Pinned column bg — maps to bg-bg-pinned / bg-bg-pinned-cell Tailwind classes */
+  --color-bg-pinned: var(--fk-card-solid);
+  --color-bg-pinned-cell: var(--fk-card-solid);
+  --color-bg-pinned-hover: var(--fk-control-hover);
+  --color-bg-pinned-selected: color-mix(in srgb, var(--fk-card-solid) 88%, var(--fk-primary));
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  /* Disable text selection on UI chrome — opt back in per element below.
+     Native desktop (Wails) feel: chrome text isn't selectable; only form
+     fields + explicitly copyable content (e.g. raw JSON) are.
+     Anchored on `body` (not `#root`) so Radix portals — Sheet / Dialog /
+     Dropdown / Tooltip / Sonner mount under document.body, outside #root —
+     inherit the rule too. */
+  body {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  input,
+  textarea,
+  [contenteditable="true"] {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  /* WebView2 (Edge) adds its own reveal/clear buttons to inputs, duplicating the app's eye toggle. */
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
+  }
+
+  body {
+    @apply text-foreground text-body;
+    /* NOT `bg-background`: that utility compiles to `background-color`, and --background
+     * resolves to --fk-bg which is a linear-gradient. A gradient in background-color is an
+     * invalid declaration, so it gets dropped and the canvas renders transparent — which
+     * reads as a black page in light mode. The shorthand accepts a gradient. */
+    background: var(--background) fixed;
+    font-family: var(--font-sans);
+  }
+
+  /* Interactive cursor */
+  button,
+  a[href],
+  label[for],
+  select,
+  summary,
+  [role="button"],
+  [role="menuitem"],
+  [role="menuitemcheckbox"],
+  [role="menuitemradio"],
+  [role="option"],
+  [role="tab"],
+  [role="checkbox"],
+  [role="radio"],
+  [role="switch"],
+  [role="combobox"],
+  [role="link"],
+  [data-slot="select-trigger"],
+  [data-slot="checkbox"],
+  [data-slot="switch"],
+  [data-slot="radio-group-item"],
+  [data-slot="dropdown-menu-trigger"],
+  [data-slot="trigger"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [disabled],
+  [aria-disabled="true"],
+  [data-disabled] {
+    cursor: not-allowed;
+  }
+
+  /* Recharts marks its `<svg>` with `tabindex="0"` for the accessibility layer, so clicking a
+     chart drops the UA focus ring around the whole plot. Suppress it for pointer focus and keep
+     a token-coloured ring for keyboard users (arrow keys still walk the data points). */
+  .recharts-surface:focus {
+    outline: none;
+  }
+  .recharts-surface:focus-visible {
+    outline: 2px solid var(--fk-primary);
+    outline-offset: 2px;
+    border-radius: var(--fk-radius-base);
+  }
+
+  /* The band highlight behind the hovered category is a hover affordance, and a finger has no
+     hover: a tap paints it and nothing ever fires the mouseleave that would clear it, so it stays
+     until the next tap lands elsewhere. On a single-category chart that band is the whole plot
+     area, which reads as the chart having been selected. Hover is the only thing it communicates,
+     so it costs nothing to drop where hover does not exist. */
+  @media (pointer: coarse) {
+    .recharts-tooltip-cursor {
+      display: none;
+    }
+  }
+}
+
+/* Windows 11 Fluent Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--fk-fg) 20%, transparent);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--fk-fg) 35%, transparent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: color-mix(in srgb, var(--fk-fg) 45%, transparent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Hide scrollbar arrows/buttons */
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Windows 11 Page Transition Animation */
+@keyframes win11-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-win11-slide-up {
+  animation: win11-slide-up 200ms cubic-bezier(0.1, 0.9, 0.2, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-win11-slide-up {
+    animation: none !important;
+  }
+}
+
+/* fk's virtual body renders no rows while its scroller is 0px tall (virtual-core returns no range
+   for outerSize 0), and with a split header the scroller holds nothing else — so it stays 0px and
+   the table shows the header and pagination with no rows. One row's height breaks the loop: the
+   first rows render, the bottom padding row grows the scroller, and the virtualizer re-measures.
+   Keep in sync with `estimateRowHeight` in components/table/data-table.tsx. */
+.app-data-table .fk-table-scroll {
+  min-height: 52px;
+}
+
+/* Aside nav indicator: replace fluentkit's "snake" (bar stretches across both items, then
+   shrinks onto the new one) with a Fluent-style grow-in at the new item. fluentkit marks the
+   stretched frame with an inline `transition: none` — hide the bar there, so when it lands
+   on the target only opacity/scale animate and top/height jump. Not !important: the inline
+   `transition: none` must still win so the hide is instant. */
+.fk-aside .fk-aside__indicator {
+  transform-origin: center;
+  transition: opacity 0.12s ease-out, transform 0.22s cubic-bezier(0.1, 0.9, 0.2, 1);
+}
+.fk-aside .fk-aside__indicator[style*='transition: none'],
+.fk-aside .fk-aside__indicator[style*='transition:none'] {
+  opacity: 0;
+  transform: scaleY(0.2);
+}

@@ -1,0 +1,428 @@
+{
+  "brand": "GoLogin",
+  "nav": {
+    "profiles": "Profiles",
+    "trash": "Trash",
+    "proxies": "Proxies",
+    "groups": "Groups",
+    "browsers": "Browsers",
+    "settings": "Settings",
+    "openNavigation": "Open navigation",
+    "collapseNav": "Collapse menu",
+    "expandNav": "Expand menu"
+  },
+  "common": {
+    "back": "Back",
+    "breadcrumb": "Breadcrumb",
+    "preferences": "Preferences",
+    "theme": "Theme",
+    "language": "Language",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "toggleTheme": "Toggle theme",
+    "comingSoon": "Coming soon",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "close": "Close",
+    "edit": "Edit",
+    "error": "Something went wrong",
+    "save": "Save"
+  },
+  "status": {
+    "running": "Running: {{count}}",
+    "downloading": "Downloading {{title}} {{percent}}%",
+    "downloadFailed": "Download of {{title}} failed: {{message}}"
+  },
+  "table": {
+    "bulkActions": "Bulk actions",
+    "clearSelection": "Clear selection",
+    "emptyHint": "There is nothing to show yet.",
+    "emptyTitle": "No data",
+    "loadFailed": "Could not load data.",
+    "refresh": "Refresh",
+    "resetColumns": "Reset column widths",
+    "search": "Search...",
+    "selected": "{{count}} selected"
+  },
+  "profiles": {
+    "summary": "{{count}} profiles in total",
+    "searchPlaceholder": "Search by profile name...",
+    "create": "Create",
+    "creating": "Creating...",
+    "importing": "Importing...",
+    "col": {
+      "name": "Name",
+      "group": "Group",
+      "tags": "Tags",
+      "proxy": "Proxy",
+      "version": "Version",
+      "status": "Status",
+      "lastOpened": "Last opened",
+      "actions": "Actions",
+      "deletedAt": "Deleted at"
+    },
+    "status": {
+      "idle": "Stopped",
+      "loading": "Starting",
+      "downloading": "Downloading browser",
+      "running": "Running",
+      "closing": "Closing",
+      "error": "Error"
+    },
+    "actions": {
+      "open": "Open",
+      "openAria": "Open profile",
+      "close": "Close",
+      "closeAria": "Close profile",
+      "starting": "Opening",
+      "cancel": "Cancel launch",
+      "focus": "Bring window to front",
+      "regenerate": "Regenerate fingerprint",
+      "trash": "Move to trash"
+    },
+    "filter": {
+      "group": "Filter by group",
+      "tag": "Filter by tag"
+    },
+    "version": {
+      "latest": "Latest",
+      "installed": "Installed"
+    },
+    "proxy": {
+      "direct": "Direct connection",
+      "saved": "Saved proxy",
+      "savedPlaceholder": "Pick a saved proxy (optional)",
+      "string": "Proxy string",
+      "stringPlaceholder": "host:port, host:port:user:pass or user:pass@host:port",
+      "check": "Check",
+      "checkFailed": "Could not check the proxy.",
+      "alive": "Proxy is alive. IP {{ip}} ({{country}}), {{ms}} ms.",
+      "dead": "Proxy is not working: {{error}}"
+    },
+    "field": {
+      "name": "Profile name",
+      "namePlaceholder": "e.g. Shop 01",
+      "group": "Group",
+      "noGroup": "No group",
+      "tags": "Tags",
+      "tagsPlaceholder": "Type a tag and press Enter",
+      "note": "Note",
+      "proxy": "Proxy",
+      "version": "Browser version",
+      "webrtc": "Enable WebRTC",
+      "webrtcHint": "Turn off to block WebRTC from leaking the real IP."
+    },
+    "new": {
+      "button": "New profile",
+      "title": "New profile",
+      "tabSingle": "Single",
+      "tabBulk": "Bulk",
+      "tabImport": "Import"
+    },
+    "edit": {
+      "title": "Edit profile"
+    },
+    "bulk": {
+      "count": "Count",
+      "startIndex": "Start index",
+      "prefix": "Name prefix",
+      "prefixHint": "Name = prefix + running number, e.g. \"Profile 1\".",
+      "proxies": "Proxy list",
+      "proxiesHint": "One proxy per line, assigned round-robin to the profiles. Leave empty for no proxy.",
+      "progress": "Created {{done}}/{{total}}",
+      "result": "Created {{created}} profiles, {{failed}} failed.",
+      "failedItem": "Item",
+      "failedReason": "Reason",
+      "again": "Create more",
+      "open": "Open",
+      "close": "Close",
+      "group": "Change group",
+      "tags": "Set tags",
+      "proxy": "Assign proxy",
+      "trash": "Trash"
+    },
+    "running": {
+      "count": "{{count}} running",
+      "closeAll": "Close all",
+      "closeAllTitle": "Close all profiles?",
+      "closeAllBody": "{{count}} running profiles will be closed.",
+      "arrange": {
+        "button": "Arrange",
+        "gridLabel": "Grid",
+        "gridDescription": "Tile windows evenly over the screen.",
+        "gridGapLabel": "Grid with gaps",
+        "gridGapDescription": "Same grid with 8 px between windows.",
+        "rowLabel": "Side by side",
+        "rowDescription": "All windows in one row.",
+        "columnLabel": "Stacked",
+        "columnDescription": "All windows in one column."
+      },
+      "toast": {
+        "allClosed": "All profiles closed",
+        "closeFailed": "Could not close all profiles",
+        "arranged": "Windows arranged",
+        "arrangeFailed": "Could not arrange the windows"
+      }
+    },
+    "bulkOpen": {
+      "action": "Open with options...",
+      "title": "Open profiles",
+      "desc": "{{count}} profiles will be opened. Running profiles are skipped.",
+      "start": "Open {{count}} profiles",
+      "concurrency": "Concurrent launches",
+      "concurrencyHint": "Profiles starting at the same time ({{min}}-{{max}}).",
+      "concurrencyInvalid": "Enter a whole number from {{min}} to {{max}}",
+      "delay": "Delay (ms)",
+      "delayHint": "Pause between two launches.",
+      "delayInvalid": "Enter a whole number from 0 to {{max}}",
+      "proxies": "Temporary proxy list (optional)",
+      "proxiesHint": "One proxy per line, assigned round-robin to the profiles for this run only. Not saved.",
+      "proxiesInvalid": "{{count}} invalid lines (line {{lines}})",
+      "proxiesCount": "{{count}} valid proxies",
+      "progress": "Done {{done}}/{{total}}, failed {{failed}}",
+      "result": "Opened {{ok}} profiles, {{failed}} failed.",
+      "cancelRun": "Stop opening",
+      "cancelled": "Stopped. Profiles already starting keep going.",
+      "startFailed": "Could not start opening the profiles",
+      "cancelFailed": "Could not stop the launch"
+    },
+    "bulkEdit": {
+      "group": "Change group of {{count}} profiles",
+      "tags": "Set tags on {{count}} profiles (replaces existing tags)",
+      "proxy": "Assign proxy to {{count}} profiles"
+    },
+    "import": {
+      "label": "Profile list",
+      "hint": "One per line: name|proxy (proxy is optional).",
+      "loadFile": "Choose .txt/.csv file",
+      "check": "Check",
+      "ok": "Valid",
+      "problemName": "Invalid name",
+      "problemProxy": "Invalid proxy",
+      "validCount": "{{count}} valid lines",
+      "invalidCount": "{{count}} invalid lines (skipped)",
+      "previewTruncated": "Showing the first {{shown}} of {{total}} lines.",
+      "readFailed": "Could not read the file.",
+      "submit": "Import {{count}} profiles"
+    },
+    "trash": {
+      "confirmTitle": "Move to trash?",
+      "confirmBodyOne": "Profile \"{{name}}\" will be moved to the trash. You can restore it later.",
+      "confirmBodyMany": "{{count}} profiles will be moved to the trash. You can restore them later.",
+      "confirm": "Move to trash",
+      "summary": "{{count}} profiles in the trash",
+      "back": "Back to profiles"
+    },
+    "restore": {
+      "action": "Restore",
+      "confirmTitle": "Restore profiles?",
+      "confirmBody": "Restore {{count}} profiles.",
+      "confirm": "Restore"
+    },
+    "hardDelete": {
+      "action": "Delete permanently",
+      "confirmTitle": "Delete permanently?",
+      "confirmBody": "Permanently delete {{count}} profiles and all their browser data. This cannot be undone.",
+      "confirm": "Delete permanently"
+    },
+    "regenerate": {
+      "confirmTitle": "Regenerate fingerprint?",
+      "confirmBody": "Profile \"{{name}}\" gets a brand-new fingerprint. Its browsing data is kept.",
+      "confirm": "Regenerate"
+    },
+    "toast": {
+      "created": "Profile created",
+      "createFailed": "Could not create the profile",
+      "importFailed": "Import failed",
+      "updated": "Profile updated",
+      "updatedMany": "Updated {{count}} profiles",
+      "trashed": "Moved {{count}} profiles to the trash",
+      "restored": "Restored {{count}} profiles",
+      "deleted": "Permanently deleted {{count}} profiles",
+      "fingerprintRegenerated": "Fingerprint regenerated",
+      "someFailed": "{{count}} profiles failed"
+    },
+    "validation": {
+      "nameRequired": "Enter a profile name",
+      "nameTooLong": "At most {{max}} characters",
+      "noteTooLong": "Note is at most {{max}} characters",
+      "proxyInvalid": "Invalid proxy. Use host:port, host:port:user:pass or user:pass@host:port.",
+      "proxyListInvalid": "Some proxy lines are invalid.",
+      "tagTooLong": "Each tag is at most {{max}} characters",
+      "tooManyTags": "At most {{max}} tags",
+      "countRange": "Count must be between 1 and {{max}}",
+      "prefixRequired": "Enter a name prefix",
+      "startIndex": "Start index must be 0 or more"
+    }
+  },
+  "proxies": {
+    "summary": "{{count}} proxies in total",
+    "searchPlaceholder": "Search by address, name, IP, country...",
+    "col": {
+      "scheme": "Type",
+      "address": "Address",
+      "username": "Username",
+      "status": "Status",
+      "country": "Country",
+      "publicIp": "Public IP",
+      "lastChecked": "Last checked",
+      "actions": "Actions"
+    },
+    "status": {
+      "live": "Live",
+      "die": "Dead",
+      "pending": "Not checked"
+    },
+    "field": {
+      "scheme": "Type",
+      "address": "Address (host:port)",
+      "username": "Username",
+      "password": "Password",
+      "name": "Name",
+      "nameHint": "Optional label. Defaults to the address.",
+      "format": "Line format"
+    },
+    "new": {
+      "button": "New proxy",
+      "title": "New proxy",
+      "tabSingle": "Single",
+      "tabBulk": "Import",
+      "create": "Add proxy"
+    },
+    "edit": {
+      "title": "Edit proxy"
+    },
+    "import": {
+      "label": "Proxy list",
+      "hint": "One proxy per line, at most {{max}} lines.",
+      "autoDetect": "Auto-detect",
+      "submit": "Import {{count}} proxies",
+      "importing": "Importing...",
+      "failed": "Import failed",
+      "inserted": "Added {{count}} new proxies",
+      "dup": "Duplicates skipped: {{count}}",
+      "invalid": "Invalid lines skipped: {{count}}",
+      "again": "Import more"
+    },
+    "verify": {
+      "valid": "valid of {{total}} lines",
+      "malformed": "{{count}} invalid",
+      "duplicates": "{{count}} repeated",
+      "tooMany": "too many lines (max {{max}})"
+    },
+    "check": {
+      "one": "Check proxy",
+      "many": "Check selected",
+      "progress": "Checked {{done}}/{{total}}",
+      "alive": "Proxy is alive. IP {{ip}} ({{country}}).",
+      "dead": "Proxy is not working.",
+      "batchDone": "{{alive}} of {{total}} proxies are alive",
+      "failed": "Could not check the proxy."
+    },
+    "delete": {
+      "action": "Delete",
+      "title": "Delete proxies?",
+      "bodyOne": "Proxy {{address}} will be deleted. Profiles using it are kept and switch to a direct connection.",
+      "bodyMany": "{{count}} proxies will be deleted. Profiles using them are kept and switch to a direct connection.",
+      "confirm": "Delete"
+    },
+    "toast": {
+      "created": "Proxy added",
+      "updated": "Proxy updated",
+      "deleted": "Deleted {{count}} proxies"
+    },
+    "validation": {
+      "addressInvalid": "Enter a valid host:port (port 1-65535).",
+      "nameTooLong": "At most {{max}} characters"
+    }
+  },
+  "groups": {
+    "summary": "{{count}} groups in total",
+    "searchPlaceholder": "Search by name or note...",
+    "col": {
+      "name": "Name",
+      "note": "Note",
+      "profiles": "Profiles",
+      "actions": "Actions"
+    },
+    "field": {
+      "name": "Group name",
+      "color": "Color",
+      "note": "Note"
+    },
+    "new": {
+      "button": "New group",
+      "title": "New group",
+      "create": "Create"
+    },
+    "edit": {
+      "title": "Edit group"
+    },
+    "delete": {
+      "action": "Delete group",
+      "title": "Delete group?",
+      "body": "Group \"{{name}}\" will be deleted. Its {{count}} profiles are NOT deleted; they just lose the group.",
+      "confirm": "Delete group"
+    },
+    "toast": {
+      "created": "Group created",
+      "updated": "Group updated",
+      "deleted": "Group deleted"
+    },
+    "validation": {
+      "nameRequired": "Enter a group name",
+      "nameTooLong": "At most {{max}} characters",
+      "noteTooLong": "Note is at most {{max}} characters"
+    }
+  },
+  "browsers": {
+    "summary": "{{count}} browser versions",
+    "searchPlaceholder": "Search version...",
+    "col": {
+      "version": "Version",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "installed": "Installed",
+    "notInstalled": "Not installed",
+    "download": "Download",
+    "openFolder": "Open data folder",
+    "folder": "Data folder: {{path}}",
+    "offline": "Could not reach the download server. Showing installed versions only.",
+    "delete": {
+      "action": "Delete",
+      "title": "Delete browser?",
+      "body": "Browser version {{version}} will be deleted from disk. You can download it again later.",
+      "confirm": "Delete"
+    },
+    "toast": {
+      "downloaded": "Browser {{version}} is ready",
+      "deleted": "Browser {{version}} deleted"
+    }
+  },
+  "settings": {
+    "language": "Language",
+    "themeLabel": "Theme",
+    "theme": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "Follow system"
+    },
+    "ramGate": "RAM limit (%)",
+    "ramGateHint": "Profiles will not start above this RAM usage ({{min}}-{{max}}). Applies after restart.",
+    "maxBulk": "Concurrent launches",
+    "maxBulkHint": "How many profiles open at the same time in a bulk action ({{min}}-{{max}}).",
+    "saved": "Settings saved",
+    "saveFailed": "Could not save settings",
+    "loadFailed": "Could not load settings.",
+    "data": {
+      "title": "Data",
+      "open": "Open data folder"
+    },
+    "version": "Version {{version}}",
+    "validation": {
+      "ramRange": "Enter a whole number from {{min}} to {{max}}",
+      "bulkRange": "Enter a whole number from {{min}} to {{max}}"
+    }
+  }
+}

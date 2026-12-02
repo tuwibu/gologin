@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>GoLogin</title>
+    <script>
+      // Set the theme before first paint so the UI never flashes the wrong mode on cold start.
+      // Mirrors src/providers/theme.tsx: fluentkit drives [data-theme] on <html> and persists
+      // the mode under 'fk-theme-mode' (anything but 'light' means dark).
+      (function () {
+        var mode = 'dark';
+        try {
+          if (localStorage.getItem('fk-theme-mode') === 'light') mode = 'light';
+        } catch (e) {
+          /* storage unavailable — fall back to the default */
+        }
+        document.documentElement.setAttribute('data-theme', mode);
+        document.documentElement.style.colorScheme = mode;
+      })();
+    </script>
+</head>
+<body>
+<div id="root"></div>
+<script src="./src/main.tsx" type="module"></script>
+</body>
+</html>
